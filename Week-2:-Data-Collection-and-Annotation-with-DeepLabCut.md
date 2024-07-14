@@ -24,15 +24,15 @@ These resources typically discuss factors like:
 
 ## DeepLabCut's Annotation Tools Activities
 
-Here are specific activities for the "DeepLabCut's Annotation Tools" step:
+Here are specific activities for the ["DeepLabCut's Annotation Tools"](https://deeplabcut.github.io/DeepLabCut/docs/beginner-guides/manage-project.html) step:
 
-**Exploring Annotation Functionality**: Students should explore DeepLabCut's built-in annotation tools through the documentation or tutorials. Common tools include "Chunk labeling," which allows efficient annotation of keypoints on video frames.
+**Exploring Annotation Functionality**: Students should explore DeepLabCut's [built-in annotation tools](https://deeplabcut.github.io/DeepLabCut/docs/beginner-guides/labeling.html) through the documentation or tutorials. Common tools include "Chunk labeling," which allows efficient annotation of keypoints on video frames.
 
 **Understanding Keypoint Definitions**: DeepLabCut requires defining the keypoints of interest (e.g., head, paws) for the chosen pose estimation task. Students should clearly define these keypoints based on their chosen behavior analysis.
 
 **Practicing with Annotation Tools**: Encourage students to practice using DeepLabCut's annotation tools on a small subset of video frames. This helps them get comfortable with the interface and annotation process.
 
-**Annotating Training and Validation Datasets**: Students will use DeepLabCut's tools to annotate keypoints on a significant portion of their video frames. Remember to separate the data into training and validation sets for model evaluation.
+**Annotating Training and Validation Datasets**: Students will use DeepLabCut's tools to annotate keypoints on a significant portion of their video frames. Remember to [separate the data into training and validation sets](https://deeplabcut.github.io/DeepLabCut/docs/beginner-guides/Training-Evaluation.html) for model evaluation.
 
 **Ensuring Annotation Consistency**: It's crucial to maintain consistency in keypoint annotation across different video frames. Encourage students to discuss strategies for ensuring consistency, such as using reference images or collaborating on annotation tasks.
 
