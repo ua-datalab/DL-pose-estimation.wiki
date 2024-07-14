@@ -25,14 +25,32 @@ You can find a list of DeepLabCut resources to learn how to use it.
 * [Docs: User Overview](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/UseOverviewGuide.md)
 * [Workshop materials](https://github.com/DeepLabCut/DeepLabCut-Workshop-Materials)
 
+***
 
+## Background and Relevance: DeepLabCut for Video Pose Analysis
 
+**The Problem of Pose Estimation**: Understanding how animals and humans move is crucial in various fields, from biology and neuroscience to sports science and human-computer interaction. Extracting pose information (body part locations) from video data is a challenging task known as pose estimation. Traditional methods rely on handcrafted features and are often complex and domain-specific.
 
+**Deep Learning Revolutionizes Pose Estimation**: Deep learning approaches, particularly convolutional neural networks (CNNs), have revolutionized pose estimation. CNNs can automatically learn relevant features from images, leading to more accurate and robust pose estimation. However, building and training deep learning models from scratch requires significant expertise and computational resources.
 
+**DeepLabCut: A User-Friendly Deep Learning Toolbox for Pose Estimation**
 
+[DeepLabCut](https://deeplabcut.github.io/DeepLabCut/README.html) is a user-friendly, open-source toolbox specifically designed for animal pose estimation using deep learning. It simplifies the process by providing tools for data collection, annotation, training, and analysis. 
 
+DeepLabCut offers several advantages:
 
+* **Reduced Coding Burden**: DeepLabCut eliminates the need to build complex deep learning pipelines from scratch. Users can focus on data preparation and customizing training configurations.
+* **Streamlined Workflow**: DeepLabCut offers a structured workflow for pose estimation projects. It guides users through data collection, annotation, training, and evaluation stages.
+* **Built-in Functionality**: DeepLabCut provides functionalities for data pre-processing, model training, evaluation, and video analysis. This reduces the need for external libraries and simplifies project development.
+Expected Study Cases: Exploring Animal and Human Movement
 
+This learning plan leverages DeepLabCut to explore video pose analysis. Here are some potential study cases:
+
+* **Animal Behavior Analysis**: Students can analyze animal behavior in videos, such as tracking limb movements in walking insects or quantifying head orientation in freely behaving rodents.
+* **Human Motion Capture**: DeepLabCut can be used for basic human motion capture tasks, like tracking body part movements during exercise routines or analyzing simple gestures.
+* **Object Pose Estimation**: While DeepLabCut is primarily designed for animal and human pose estimation, it can be adapted for simpler object pose estimation tasks. For instance, students could track the orientation of a toy car in a video.
+
+By working with DeepLabCut, students gain practical experience with deep learning applications in pose estimation while exploring animal or human movement in videos. This project provides a foundation for further exploration of deep learning techniques in computer vision tasks.
 
 
 ***
