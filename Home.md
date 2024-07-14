@@ -4,19 +4,20 @@
 
 ***
 
-## DeepLabCut Replicability Tutorial
+## DeepLabCut Applications Tutorial
 
-Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting animal poses without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [DeepLabCut](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like GUIs, performance improvements, and active-learning-based refinement. We offer a step-by-step guide for creating a reusable analysis pipeline with a GPU in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
+Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting [animal poses](https://en.wikipedia.org/wiki/Pose_tracking) without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [_DeepLabCut_](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like [GUIs](https://en.wikipedia.org/wiki/Graphical_user_interface), performance improvements, and [active-learning-based](https://en.wikipedia.org/wiki/Active_learning) refinement. We offer a step-by-step guide for creating a reusable analysis [pipeline](https://en.wikipedia.org/wiki/Pipeline_(computing)) with a [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
 
-DeepLabCut offers tools to create annotated training sets, train feature detectors, and analyze behavioral videos. It is used with mice, zebrafish, flies, and even rare subjects like babies and cheetahs.
+_DeepLabCut_ offers tools to create annotated [training sets](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets), train feature detectors, and analyze behavioral videos. It is used with mice, zebrafish, flies, and even rare subjects like babies and cheetahs.
 
 ***
 
 ## DeepLabCut resources
 
-You can find a list of DeepLabCut resources to learn how to use it.
+You can find a list of _DeepLabCut_ resources to learn how to use it.
 
-* [Main Github](https://deeplabcut.github.io/DeepLabCut/README.html)
+* [Main Github](https://github.com/DeepLabCut/DeepLabCut)
+* [DeepLabCut Documentation](https://deeplabcut.github.io/DeepLabCut/README.html)
 * [Docs 1: Beginners Guide](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/beginners-guide.md)
 * [Docs 2: Manage Project](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/manage-project.md)
 * [Docs 3: Labeling GUI](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/labeling.md)
@@ -29,36 +30,37 @@ You can find a list of DeepLabCut resources to learn how to use it.
 
 ## Background and Relevance: DeepLabCut for Video Pose Analysis
 
-**The Problem of Pose Estimation**: Understanding how animals and humans move is crucial in various fields, from biology and neuroscience to sports science and human-computer interaction. Extracting pose information (body part locations) from video data is a challenging task known as pose estimation. Traditional methods rely on handcrafted features and are often complex and domain-specific.
+**The Problem of Pose Estimation**: Understanding how animals and humans move is crucial in various fields, from biology and neuroscience to sports science and [human-computer interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction). Extracting [pose information](https://en.wikipedia.org/wiki/Pose_tracking) (body part locations) from video data is a challenging task known as [pose estimation](https://en.wikipedia.org/wiki/3D_pose_estimation). Traditional methods rely on handcrafted features and are often complex and domain-specific.
 
-**Deep Learning Revolutionizes Pose Estimation**: Deep learning approaches, particularly convolutional neural networks (CNNs), have revolutionized pose estimation. CNNs can automatically learn relevant features from images, leading to more accurate and robust pose estimation. However, building and training deep learning models from scratch requires significant expertise and computational resources.
+**Deep Learning Revolutionizes Pose Estimation**: [Deep learning](https://en.wikipedia.org/wiki/Deep_learning) approaches, particularly [convolutional neural networks (CNNs)](https://en.wikipedia.org/wiki/Convolutional_neural_network), have revolutionized pose estimation. CNNs can automatically learn relevant features from images, leading to more accurate and robust pose estimation. However, building and training deep learning models from scratch requires significant expertise and computational resources.
 
 **DeepLabCut: A User-Friendly Deep Learning Toolbox for Pose Estimation**
 
-[DeepLabCut](https://deeplabcut.github.io/DeepLabCut/README.html) is a user-friendly, open-source toolbox specifically designed for animal pose estimation using deep learning. It simplifies the process by providing tools for data collection, annotation, training, and analysis. 
+[_DeepLabCut_](https://deeplabcut.github.io/DeepLabCut/README.html) is a user-friendly, open-source toolbox specifically designed for animal pose estimation using deep learning. It simplifies the process by providing tools for data collection, annotation, training, and analysis. 
 
 DeepLabCut offers several advantages:
 
-* **Reduced Coding Burden**: DeepLabCut eliminates the need to build complex deep learning pipelines from scratch. Users can focus on data preparation and customizing training configurations.
-* **Streamlined Workflow**: DeepLabCut offers a structured workflow for pose estimation projects. It guides users through data collection, annotation, training, and evaluation stages.
-* **Built-in Functionality**: DeepLabCut provides functionalities for data pre-processing, model training, evaluation, and video analysis. This reduces the need for external libraries and simplifies project development.
-Expected Study Cases: Exploring Animal and Human Movement
+* **Reduced Coding Burden**: _DeepLabCut_ eliminates the need to build complex deep learning pipelines from scratch. Users can focus on data preparation and customizing training configurations.
+* **Streamlined Workflow**: _DeepLabCut_ offers a structured workflow for pose estimation projects. It guides users through data collection, annotation, training, and evaluation stages.
+* **Built-in Functionality**: _DeepLabCut_ provides functionalities for data pre-processing, model training, evaluation, and video analysis. This reduces the need for external libraries and simplifies project development.
 
-This learning plan leverages DeepLabCut to explore video pose analysis. Here are some potential study cases:
+## Expected Study Cases: Exploring Animal and Human Movement
+
+This learning plan leverages _DeepLabCut_ to explore video pose analysis. Here are some potential study cases:
 
 * **Animal Behavior Analysis**: Students can analyze animal behavior in videos, such as tracking limb movements in walking insects or quantifying head orientation in freely behaving rodents.
-* **Human Motion Capture**: DeepLabCut can be used for basic human motion capture tasks, like tracking body part movements during exercise routines or analyzing simple gestures.
-* **Object Pose Estimation**: While DeepLabCut is primarily designed for animal and human pose estimation, it can be adapted for simpler object pose estimation tasks. For instance, students could track the orientation of a toy car in a video.
+* **Human Motion Capture**: _DeepLabCut_ can be used for basic human motion capture tasks, like tracking body part movements during exercise routines or analyzing simple gestures.
+* **Object Pose Estimation**: While _DeepLabCut_ is primarily designed for animal and human pose estimation, it can be adapted for simpler object pose estimation tasks. For instance, students could track the orientation of a toy car in a video.
 
-By working with DeepLabCut, students gain practical experience with deep learning applications in pose estimation while exploring animal or human movement in videos. This project provides a foundation for further exploration of deep learning techniques in computer vision tasks.
+By working with _DeepLabCut_, students gain practical experience with deep learning applications in pose estimation while exploring animal or human movement in videos. This project provides a foundation for further exploration of deep learning techniques in [computer vision](https://en.wikipedia.org/wiki/Computer_vision) tasks.
 
 ***
 
 ## Learning Plan: Leveraging DeepLabCut for Video Pose Analysis (4 Weeks)
 
-This plan guides undergraduate students to leverage the DeepLabCut toolbox for building a video pose estimation system.
+This plan guides participants to leverage the _DeepLabCut_ toolbox for building a video pose estimation system.
 
-**Target Audience**: Undergraduate students with basic Python programming knowledge and an interest in deep learning and computer vision.
+**Target Audience**: Participants with basic [Python programming](https://en.wikipedia.org/wiki/Python_(programming_language)) knowledge and an interest in [deep learning](https://en.wikipedia.org/wiki/Deep_learning) and [computer vision](https://en.wikipedia.org/wiki/Computer_vision).
 
 **Software**: Python (with libraries like NumPy, OpenCV)
 
@@ -77,7 +79,7 @@ Created: 07/13/2024 (C. Lizárraga)
 
 Updated: 07/15/2024 (C. Lizárraga)
 
-[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
 
 
