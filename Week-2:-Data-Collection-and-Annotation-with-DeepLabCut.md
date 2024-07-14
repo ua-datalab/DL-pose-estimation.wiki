@@ -8,7 +8,9 @@
 
 Here's a breakdown of activities for the "Data Collection Considerations" step:
 
-**Reviewing DeepLabCut's Recommendations**: Students should revisit the DeepLabCut documentation or tutorials on data collection (https://github.com/DeepLabCut/DeepLabCut). These resources typically discuss factors like:
+**Reviewing DeepLabCut's Recommendations**: Students should revisit the [DeepLabCut documentation or tutorials on data collection](https://github.com/DeepLabCut/DeepLabCut). Please see this [DeepCutLab beginners guide](https://deeplabcut.github.io/DeepLabCut/docs/beginner-guides/beginners-guide.html).
+
+These resources typically discuss factors like:
 
 * **Background**: A clean, uncluttered background with high contrast between the subject and background is preferred for accurate keypoint detection. Students might need to adjust their background setup (e.g., using a green screen).
 
@@ -60,7 +62,7 @@ Created: 07/13/2024 (C. Lizárraga)
 
 Updated: 07/15/2024 (C. Lizárraga)
 
-[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
 
 
