@@ -1,4 +1,4 @@
-## Welcome to the DL-pose-estimation Wiki!
+## Welcome to the Deep Learning pose estimation Wiki!
 
 <img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1628250004229-KVYD7JJVHYEFDJ32L9VJ/DLClogo2021.jpg?format=1000w" width=640>
 
@@ -6,7 +6,7 @@
 
 ## DeepLabCut Replicability Tutorial
 
-Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting animal poses without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [DeepLabCut](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like GUIs, performance improvements, and active-learning-based refinement. We offer a step-by-step guide for creating a reusable analysis pipeline with a GPU in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like Google Colaboratory.
+Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting animal poses without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [DeepLabCut](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like GUIs, performance improvements, and active-learning-based refinement. We offer a step-by-step guide for creating a reusable analysis pipeline with a GPU in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
 
 DeepLabCut offers tools to create annotated training sets, train feature detectors, and analyze behavioral videos. It is used with mice, zebrafish, flies, and even rare subjects like babies and cheetahs.
 
@@ -16,7 +16,7 @@ DeepLabCut offers tools to create annotated training sets, train feature detecto
 
 You can find a list of DeepLabCut resources to learn how to use it.
 
-* [Main Github](https://github.com/DeepLabCut)
+* [Main Github](https://deeplabcut.github.io/DeepLabCut/README.html)
 * [Docs 1: Beginners Guide](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/beginners-guide.md)
 * [Docs 2: Manage Project](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/manage-project.md)
 * [Docs 3: Labeling GUI](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/labeling.md)
@@ -62,10 +62,10 @@ This plan guides undergraduate students to leverage the DeepLabCut toolbox for b
 
 **Software**: Python (with libraries like NumPy, OpenCV)
 
-* **Week 1**: DeepLabCut Introduction and Environment Setup.
-* **Week 2**: Data Collection and Annotation with DeepLabCut.
-* **Week 3**: DeepLabCut Training and Evaluation.
-* **Week 4**: Video Analysis and Refinement.
+* [**Week 1**: DeepLabCut Introduction and Environment Setup](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-1:-DeepLabCut-Introduction-and-Environment-Setup).
+* [**Week 2**: Data Collection and Annotation with DeepLabCut](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-2:-Data-Collection-and-Annotation-with-DeepLabCut).
+* [**Week 3**: DeepLabCut Training and Evaluation](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-3:-DeepLabCut-Training-and-Evaluation).
+* [**Week 4**: Video Analysis and Refinement](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-4:-Video-Analysis-and-Refinement).
 
 This revised plan leverages DeepLabCut's capabilities, reducing the need for students to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
 
