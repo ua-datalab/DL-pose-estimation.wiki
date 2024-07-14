@@ -1,4 +1,6 @@
 
+<img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1588292233203-FD1DVKAQYNV2TU91CO7R/ke17ZwdGBToddI8pDm48kIX24IsDPzy6M4KUaihfICJZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIxtGUdkzp028KVNnpOijF3PweOM5su6FUQHO6Wkh72Nw/dlc_eco.gif?format=1000w" width=640>
+
 * **DeepLabCut Exploration**: Instead of building a deep learning model from scratch, this week focuses on DeepLabCut's functionalities. Students will explore the DeepLabCut documentation and tutorials to understand its capabilities for animal pose estimation tasks.
 * **Environment Setup**: Following DeepLabCut's instructions, students will install DeepLabCut and its dependencies. They will set up a development environment (e.g., Anaconda) to manage Python libraries.
 * **Sample Project Exploration**: DeepLabCut offers sample projects to get users started. Students will work through a sample project to gain hands-on experience with DeepLabCut's workflow for data collection, annotation, training, and analysis.
@@ -9,7 +11,7 @@
 
 Here are some specific activities students can undertake during the "DeepLabCut Exploration" phase:
 
-**Reviewing DeepLabCut Documentation**: Students should focus on sections like "Getting Started" and "Tutorials" on the [DeepLabCut website](https://github.com/DeepLabCut/DeepLabCut). These sections explain core functionalities, project setup, and different workflows (single animal vs. multi-animal).
+**Reviewing DeepLabCut Documentation**: Students should focus on sections like ["Getting Started"](https://deeplabcut.github.io/DeepLabCut/README.html) and "Tutorials" on the [DeepLabCut website](https://github.com/DeepLabCut/DeepLabCut). These sections explain core functionalities, project setup, and different workflows (single animal vs. multi-animal).
 
 **Exploring DeepLabCut Functionalities**: Encourage students to explore the DeepLabCut library functions through the provided documentation and code examples. Examples include functions for data loading, pre-processing, training configuration, and model evaluation.
 
