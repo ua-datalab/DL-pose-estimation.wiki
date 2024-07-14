@@ -45,7 +45,7 @@ Here's a breakdown of activities for the "DeepLabCut's Evaluation Tools" step:
 
 **Understanding Evaluation Metrics**: Deep learning models for pose estimation are typically evaluated using metrics like:
 
-**Mean Per-Joint Error (MPJPE)**: This metric calculates the average distance between predicted and actual keypoint locations. Lower MPJPE indicates better model performance.
+**Mean Per-Joint Position Error (MPJPE)**: This metric calculates the average distance between predicted and actual keypoint locations. Lower MPJPE indicates better model performance.
 
 **Percentage of Frames with Correct Keypoints**: This metric calculates the proportion of video frames where all keypoints are predicted within a certain threshold of their actual locations.
 
