@@ -44,3 +44,15 @@ Here's a breakdown of activities for the "DeepLabCut Community and Resources" st
 By engaging in these activities, students gain practical experience with applying their trained DeepLabCut model to analyze unseen video data. They learn to evaluate the results, identify potential improvements, and explore resources for further learning and exploration of DeepLabCut's capabilities.
 
 ***
+
+Created: 07/13/2024 (C. Lizárraga)
+
+Updated: 07/15/2024 (C. Lizárraga)
+
+[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+University of Arizona. 
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
