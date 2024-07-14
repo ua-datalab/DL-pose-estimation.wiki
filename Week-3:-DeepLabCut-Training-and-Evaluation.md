@@ -67,7 +67,7 @@ Created: 07/13/2024 (C. Lizárraga)
 
 Updated: 07/15/2024 (C. Lizárraga)
 
-[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
 
 
