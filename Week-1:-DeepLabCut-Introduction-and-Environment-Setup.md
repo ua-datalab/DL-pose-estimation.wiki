@@ -11,7 +11,7 @@
 
 Here are some specific activities students can undertake during the "DeepLabCut Exploration" phase:
 
-**Reviewing DeepLabCut Documentation**: Students should focus on sections like ["Getting Started"](https://deeplabcut.github.io/DeepLabCut/README.html) and "Tutorials" on the [DeepLabCut website](https://github.com/DeepLabCut/DeepLabCut). These sections explain core functionalities, project setup, and different workflows (single animal vs. multi-animal).
+**Reviewing DeepLabCut Documentation**: Students should focus on sections like ["Getting Started"](https://deeplabcut.github.io/DeepLabCut/README.html) and ["Tutorials"](https://www.youtube.com/channel/UC2HEbWpC_1v6i9RnDMy-dfA) on the [DeepLabCut website](https://github.com/DeepLabCut/DeepLabCut). These sections explain core functionalities, project setup, and different workflows (single animal vs. multi-animal).
 
 **Exploring DeepLabCut Functionalities**: Encourage students to explore the DeepLabCut library functions through the provided documentation and code examples. Examples include functions for data loading, pre-processing, training configuration, and model evaluation.
 
@@ -23,7 +23,7 @@ Here are some specific activities students can undertake during the "DeepLabCut 
 
 Here's a breakdown of activities for the "Environment Setup" phase:
 
-**Installing DeepLabCut**: Students will follow the DeepLabCut installation instructions, which typically involve using tools like pip or Anaconda package manager. This might involve resolving any dependency issues.
+**Installing DeepLabCut**: Students will follow the [DeepLabCut installation instructions](https://deeplabcut.github.io/DeepLabCut/docs/installation.html), which typically involve using tools like pip or Anaconda package manager. This might involve resolving any dependency issues.
 
 **Installing Additional Libraries**: DeepLabCut might require additional libraries like OpenCV, NumPy, and TensorFlow/PyTorch. Students will install these libraries using their chosen package manager.
 
