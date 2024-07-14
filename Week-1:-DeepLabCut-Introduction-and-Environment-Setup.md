@@ -1,0 +1,4 @@
+
+* **DeepLabCut Exploration**: Instead of building a deep learning model from scratch, this week focuses on DeepLabCut's functionalities. Students will explore the DeepLabCut documentation and tutorials to understand its capabilities for animal pose estimation tasks.
+* **Environment Setup**: Following DeepLabCut's instructions, students will install DeepLabCut and its dependencies. They will set up a development environment (e.g., Anaconda) to manage Python libraries.
+* **Sample Project Exploration**: DeepLabCut offers sample projects to get users started. Students will work through a sample project to gain hands-on experience with DeepLabCut's workflow for data collection, annotation, training, and analysis.
