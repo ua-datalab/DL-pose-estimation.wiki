@@ -4,6 +4,10 @@
 
 ***
 
+**Workshop coordinators**: Nirav Merchant and Carlos Lizárraga
+
+***
+
 ## DeepLabCut Applications Tutorial
 
 Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting [animal poses](https://en.wikipedia.org/wiki/Pose_tracking) without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [_DeepLabCut_](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like [GUIs](https://en.wikipedia.org/wiki/Graphical_user_interface), performance improvements, and [active-learning-based](https://en.wikipedia.org/wiki/Active_learning) refinement. We offer a step-by-step guide for creating a reusable analysis [pipeline](https://en.wikipedia.org/wiki/Pipeline_(computing)) with a [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
@@ -72,6 +76,15 @@ This plan guides participants to leverage the _DeepLabCut_ toolbox for building 
 This revised plan leverages DeepLabCut's capabilities, reducing the need for students to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
 
 Remember, this is a flexible framework. Adapt it based on student progress, chosen complexity, and DeepLabCut's latest functionalities.
+
+***
+
+## Related references
+
+* [Keypoint-MoSeq: parsing behavior by linking point tracking to pose dynamics](https://www.nature.com/articles/s41592-024-02318-2)
+* [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
+* [SLEAP: A deep learning system for multi-animal pose tracking](https://www.nature.com/articles/s41592-022-01426-1?fromPaywallRec=false)
+* [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
 
 ***
 
