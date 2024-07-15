@@ -4,12 +4,39 @@ There is a large collection of available software tools and libraries that have 
 
 ## Software Libraries 
 
+* [DeepLabCut](https://deeplabcut.github.io/DeepLabCut/README.html)
 * [Lightning Pose](https://github.com/danbider/lightning-pose/)
 * [Practical Machine Learning with PyTorch](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch)
 * [SuperAnimal model at Hugging Face](https://huggingface.co/mwmathis/DeepLabCutModelZoo-SuperAnimal-TopViewMouse)
 
-# Books
+### Other 
 
+* Object Detection & Segmentation ([Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation) | [Image Classification](https://paperswithcode.com/task/image-classification) | [Object Detection](https://paperswithcode.com/task/object-detection))
+* [Hugging Face PyTorch Image Models](https://github.com/huggingface/pytorch-image-models)
+* [Next-ViT](https://github.com/bytedance/Next-ViT) ([Models](https://github.com/huggingface/pytorch-image-models?tab=readme-ov-file#models))
+* [MMSegmentation](https://github.com/open-mmlab/mmsegmentation/tree/main) ([Docs](https://mmsegmentation.readthedocs.io/en/main/) | [OpenMM Lab Family](https://github.com/open-mmlab/mmsegmentation/tree/main?tab=readme-ov-file#openmmlab-family))
+* [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.9.1/README_EN.md)
+* [Meta Segment Anything](https://github.com/facebookresearch/segment-anything)
+* [Facenet PyTorch](https://github.com/timesler/facenet-pytorch)
+* [Google MediaPipe Studio](https://mediapipe-studio.webapps.google.com/home) (Object detection, image classification, image segmentation, interactive segmentation, gesture recognition, hand landmark detection, face detection, face landmark detection, pose landmark detection,... )
+[MediaPipe 1.0](https://github.com/google-ai-edge/mediapipe?tab=readme-ov-file) ([Docs](https://ai.google.dev/edge/mediapipe/solutions/guide) | [Samples](https://github.com/google-ai-edge/mediapipe-samples/tree/main))
+
+## Open Courses
+
+* [Neuromatch Deep Learning Course](https://deeplearning.neuromatch.io/tutorials/intro.html)
+* [AI Watchlist](https://aman.ai/watch/). Distilled AI.
+* [Applications of Deep Neural Networks](https://github.com/jeffheaton/app_deep_learning). T81 558, Jeff Heaton. Washington University in Saint Louis.
+* [Applied Machine Learning](https://cornelltech.github.io/cs5785-fall-2019/). 2019 Fall CS5785 Cornell Tech.
+* [Distilled AI](https://aman.ai/). Courses, Primers, Research, Coding, Lists.
+* [Full Stack Machine Learning](https://fullstackdeeplearning.com/). Full Stack Deep Learning.
+* [Introduction to Deep Learning](https://cds.nyu.edu/deep-learning/). Yann LeCun, NYU.
+* [Google Machine Learning Education](https://developers.google.com/machine-learning). Foundational courses by Google.
+* [Introduction to Machine Learning](https://www.simplilearn.com/tutorials/machine-learning-tutorial/introduction-to-machine-learning). Simpl¡Learn.com.
+* [Reinforcement Learning Course](https://www.davidsilver.uk/teaching/). David Silver.
+* [MIT 6.S191: Introduction to Deep Learning](http://introtodeeplearning.com/). Alexander Amini.
+
+
+## Books
 
 * [Alice’s Adventures in a differentiable wonderland](https://www.sscardapane.it/alice-book#book-alices-adventures-in-a-differentiable-wonderland). A Primer on designing neural networks. Simone Scardapane.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
