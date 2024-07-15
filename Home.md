@@ -4,7 +4,7 @@
 
 ***
 
-**Workshop coordinators**: Nirav Merchant and Carlos Lizárraga
+**Workshop coordinators**: Nirav Merchant and Carlos Lizárraga. Data Science Institute, University of Arizona.
 
 ***
 
