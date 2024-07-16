@@ -60,8 +60,8 @@ There is a large collection of available software tools and libraries that have 
 
 ***
 
-Updated: 7/10/2024
+Updated: 7/15/2024
 
-University of Arizona [DataLab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2024.
+University of Arizona [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, 2024.
 
 [<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
