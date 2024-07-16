@@ -1,5 +1,8 @@
 
-<img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1588292233203-FD1DVKAQYNV2TU91CO7R/ke17ZwdGBToddI8pDm48kIX24IsDPzy6M4KUaihfICJZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIxtGUdkzp028KVNnpOijF3PweOM5su6FUQHO6Wkh72Nw/dlc_eco.gif?format=1000w" width=640>
+
+<img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1628250004229-KVYD7JJVHYEFDJ32L9VJ/DLClogo2021.jpg?format=1000w" width=640>
+
+***
 
 * **DeepLabCut Exploration**: Instead of building a deep learning model from scratch, this week focuses on DeepLabCut's functionalities. Students will explore the DeepLabCut documentation and tutorials to understand its capabilities for animal pose estimation tasks.
 * **Environment Setup**: Following DeepLabCut's instructions, students will install DeepLabCut and its dependencies. They will set up a development environment (e.g., Anaconda) to manage Python libraries.
