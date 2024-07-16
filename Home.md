@@ -1,6 +1,6 @@
 ## Welcome to the Deep Learning pose estimation Wiki!
 
-<img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1628250004229-KVYD7JJVHYEFDJ32L9VJ/DLClogo2021.jpg?format=1000w" width=640>
+<img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1588292233203-FD1DVKAQYNV2TU91CO7R/ke17ZwdGBToddI8pDm48kIX24IsDPzy6M4KUaihfICJZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIxtGUdkzp028KVNnpOijF3PweOM5su6FUQHO6Wkh72Nw/dlc_eco.gif?format=1000w" width=640>
 
 ***
 
@@ -42,7 +42,7 @@ You can find a list of _DeepLabCut_ resources to learn how to use it.
 
 [_DeepLabCut_](https://deeplabcut.github.io/DeepLabCut/README.html) is a user-friendly, open-source toolbox specifically designed for animal pose estimation using deep learning. It simplifies the process by providing tools for data collection, annotation, training, and analysis. 
 
-DeepLabCut offers several advantages:
+The _DeepLabCut_ library offers several advantages:
 
 * **Reduced Coding Burden**: _DeepLabCut_ eliminates the need to build complex deep learning pipelines from scratch. Users can focus on data preparation and customizing training configurations.
 * **Streamlined Workflow**: _DeepLabCut_ offers a structured workflow for pose estimation projects. It guides users through data collection, annotation, training, and evaluation stages.
@@ -52,11 +52,11 @@ DeepLabCut offers several advantages:
 
 This learning plan leverages _DeepLabCut_ to explore video pose analysis. Here are some potential study cases:
 
-* **Animal Behavior Analysis**: Students can analyze animal behavior in videos, such as tracking limb movements in walking insects or quantifying head orientation in freely behaving rodents.
+* **Animal Behavior Analysis**: The participants can analyze animal behavior in videos, such as tracking limb movements in walking insects or quantifying head orientation in freely behaving rodents.
 * **Human Motion Capture**: _DeepLabCut_ can be used for basic human motion capture tasks, like tracking body part movements during exercise routines or analyzing simple gestures.
-* **Object Pose Estimation**: While _DeepLabCut_ is primarily designed for animal and human pose estimation, it can be adapted for simpler object pose estimation tasks. For instance, students could track the orientation of a toy car in a video.
+* **Object Pose Estimation**: While _DeepLabCut_ is primarily designed for animal and human pose estimation, it can be adapted for simpler object pose estimation tasks. For instance, participants could track the orientation of a toy car in a video.
 
-By working with _DeepLabCut_, students gain practical experience with deep learning applications in pose estimation while exploring animal or human movement in videos. This project provides a foundation for further exploration of deep learning techniques in [computer vision](https://en.wikipedia.org/wiki/Computer_vision) tasks.
+By working with _DeepLabCut_, participants gain practical experience with deep learning applications in pose estimation while exploring animal or human movement in videos. This project provides a foundation for further exploration of deep learning techniques in [computer vision](https://en.wikipedia.org/wiki/Computer_vision) tasks.
 
 ***
 
@@ -73,9 +73,9 @@ This plan guides participants to leverage the _DeepLabCut_ toolbox for building 
 * [**Week 3**: DeepLabCut Training and Evaluation](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-3:-DeepLabCut-Training-and-Evaluation).
 * [**Week 4**: Video Analysis and Refinement](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-4:-Video-Analysis-and-Refinement).
 
-This revised plan leverages DeepLabCut's capabilities, reducing the need for students to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
+This plan leverages _DeepLabCut_'s capabilities, reducing the need for the participants to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
 
-Remember, this is a flexible framework. Adapt it based on student progress, chosen complexity, and DeepLabCut's latest functionalities.
+Remember, this is a flexible framework. Adapt it based on partixipant progress, chosen complexity, and DeepLabCut's latest functionalities.
 
 ***
 
