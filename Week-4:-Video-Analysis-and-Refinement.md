@@ -4,9 +4,9 @@
 
 ***
 
-* **Video Pose Estimation with DeepLabCut**: Students will integrate their trained DeepLabCut model with video processing functionalities to analyze unseen video data. DeepLabCut offers functionalities for loading models and making predictions on new videos.
-* **Result Visualization and Refinement**: Students will develop functionalities to visualize the pose estimation results on video frames (e.g., drawing keypoints, connecting body parts). They will evaluate the qualitative results and discuss potential refinements (e.g., hyperparameter tuning, transfer learning with pre-trained models).
-* **DeepLabCut Community and Resources**: DeepLabCut has a supportive community forum and extensive documentation. Encourage students to explore these resources for troubleshooting, further exploration of DeepLabCut's functionalities, and discovering advanced applications.
+* **Video Pose Estimation with DeepLabCut**: Participants will integrate their trained DeepLabCut model with video processing functionalities to analyze unseen video data. DeepLabCut offers functionalities for loading models and making predictions on new videos.
+* **Result Visualization and Refinement**: Participants will develop functionalities to visualize the pose estimation results on video frames (e.g., drawing keypoints, connecting body parts). They will evaluate the qualitative results and discuss potential refinements (e.g., hyperparameter tuning, transfer learning with pre-trained models).
+* **DeepLabCut Community and Resources**: DeepLabCut has a supportive community forum and extensive documentation. Encourage participants to explore these resources for troubleshooting, further exploration of DeepLabCut's functionalities, and discovering advanced applications.
 
 ***
 
@@ -14,25 +14,25 @@
 
 Here's a breakdown of activities for the "Video Pose Estimation with DeepLabCut" step:
 
-**Understanding Video Processing Functionalities**: Briefly discuss basic video processing concepts like frame extraction and manipulation. Students will leverage libraries like OpenCV to handle video data.
+**Understanding Video Processing Functionalities**: Briefly discuss basic video processing concepts like frame extraction and manipulation. Participants will leverage libraries like OpenCV to handle video data.
 
-**Integrating Trained Model with Video Processing**: DeepLabCut offers functionalities to load trained models. Students will integrate these functionalities with their video processing script to make pose predictions on each frame of a new video.
+**Integrating Trained Model with Video Processing**: DeepLabCut offers functionalities to load trained models. Participants will integrate these functionalities with their video processing script to make pose predictions on each frame of a new video.
 
-**Predicting Keypoints on New Video**: The script will use the trained model to predict keypoint locations for each frame in the new video. Students can explore DeepLabCut's functionalities for accessing these predictions.
+**Predicting Keypoints on New Video**: The script will use the trained model to predict keypoint locations for each frame in the new video. Participants can explore DeepLabCut's functionalities for accessing these predictions.
 
-**Visualizing Predictions (Optional)**: Encourage students to develop functionalities to visualize the predicted keypoints on the video frames. This could involve drawing circles on predicted keypoint locations or connecting body parts with lines.
+**Visualizing Predictions (Optional)**: Encourage participants to develop functionalities to visualize the predicted keypoints on the video frames. This could involve drawing circles on predicted keypoint locations or connecting body parts with lines.
 
-**Testing with Diverse Videos (Optional)**: If possible, students can test their video pose estimation pipeline on videos with different lighting conditions or slight variations in subject appearance compared to the training data. This helps assess model generalizability.
+**Testing with Diverse Videos (Optional)**: If possible, participants can test their video pose estimation pipeline on videos with different lighting conditions or slight variations in subject appearance compared to the training data. This helps assess model generalizability.
 
 ## Result Visualization and Refinement Activities
 
 Here are specific activities for the "Result Visualization and Refinement" step:
 
-**Evaluating Qualitative Results**: Students will visually assess the pose estimation results on the new video. This involves checking if predicted keypoints accurately represent the subject's pose in each frame.
+**Evaluating Qualitative Results**: Participants will visually assess the pose estimation results on the new video. This involves checking if predicted keypoints accurately represent the subject's pose in each frame.
 
-**Identifying Potential Issues**: Encourage students to discuss potential issues observed in the results, such as inaccurate keypoint predictions or missed frames.
+**Identifying Potential Issues**: Encourage participants to discuss potential issues observed in the results, such as inaccurate keypoint predictions or missed frames.
 
-**Discussing Refinement Strategies**: Students will brainstorm potential strategies to improve the model's performance. This could involve:
+**Discussing Refinement Strategies**: Participants will brainstorm potential strategies to improve the model's performance. This could involve:
 * **Hyperparameter Tuning**: Revisiting the training configuration and adjusting parameters like learning rate or training epochs.
 * **Data Augmentation**: Exploring different data augmentation techniques during training to improve model robustness.
 * **Transfer Learning**: Utilizing pre-trained models on similar tasks as a starting point for fine-tuning on their specific data.
@@ -41,13 +41,13 @@ Here are specific activities for the "Result Visualization and Refinement" step:
 
 Here's a breakdown of activities for the "DeepLabCut Community and Resources" step:
 
-**Exploring DeepLabCut Documentation**: Encourage students to revisit DeepLabCut's documentation for in-depth exploration of functionalities beyond those covered in the project. This might include advanced training options or customization for specific tasks.
+**Exploring DeepLabCut Documentation**: Encourage participants to revisit DeepLabCut's documentation for in-depth exploration of functionalities beyond those covered in the project. This might include advanced training options or customization for specific tasks.
 
-**Engaging with the DeepLabCut Community Forum**: The DeepLabCut community forum offers a platform for troubleshooting issues, seeking advice, and learning from other users' experiences. Encourage students to post questions and participate in discussions.
+**Engaging with the DeepLabCut Community Forum**: The DeepLabCut community forum offers a platform for troubleshooting issues, seeking advice, and learning from other users' experiences. Encourage participants to post questions and participate in discussions.
 
-**Discovering Advanced Applications**: DeepLabCut can be applied to various tasks beyond basic animal pose estimation. Students can explore the community forum and documentation to discover advanced applications that might interest them.
+**Discovering Advanced Applications**: DeepLabCut can be applied to various tasks beyond basic animal pose estimation. Participants can explore the community forum and documentation to discover advanced applications that might interest them.
 
-By engaging in these activities, students gain practical experience with applying their trained DeepLabCut model to analyze unseen video data. They learn to evaluate the results, identify potential improvements, and explore resources for further learning and exploration of DeepLabCut's capabilities.
+By engaging in these activities, participants gain practical experience with applying their trained DeepLabCut model to analyze unseen video data. They learn to evaluate the results, identify potential improvements, and explore resources for further learning and exploration of DeepLabCut's capabilities.
 
 ***
 
