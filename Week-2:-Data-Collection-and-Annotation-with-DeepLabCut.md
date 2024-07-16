@@ -1,3 +1,8 @@
+
+<img src="https://deeplabcut.github.io/DeepLabCut/_static/logo.png" width=300>
+
+***
+
 * **Data Collection Considerations**: Students will revisit their video data collection, considering DeepLabCut's recommendations for background, lighting, and marker placement (if applicable). They might need to refine their data collection setup based on these guidelines.
 * **DeepLabCut's Annotation Tools**: DeepLabCut offers built-in annotation tools (e.g., Chunk labeling) for creating training and validation datasets. Students will learn to use these tools for efficient keypoint annotation on their video frames.
 * **Data Preprocessing with DeepLabCut**: DeepLabCut provides functionalities for data pre-processing, including cropping and resizing images for training. Students will explore these functionalities and prepare their annotated data for DeepLabCut's training pipeline.
@@ -62,7 +67,7 @@ Created: 07/13/2024 (C. Lizárraga)
 
 Updated: 07/15/2024 (C. Lizárraga)
 
-[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[University of Arizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
 
 
