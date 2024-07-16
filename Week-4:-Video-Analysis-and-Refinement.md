@@ -1,3 +1,9 @@
+
+
+<img src="https://deeplabcut.github.io/DeepLabCut/_static/logo.png" width=300>
+
+***
+
 * **Video Pose Estimation with DeepLabCut**: Students will integrate their trained DeepLabCut model with video processing functionalities to analyze unseen video data. DeepLabCut offers functionalities for loading models and making predictions on new videos.
 * **Result Visualization and Refinement**: Students will develop functionalities to visualize the pose estimation results on video frames (e.g., drawing keypoints, connecting body parts). They will evaluate the qualitative results and discuss potential refinements (e.g., hyperparameter tuning, transfer learning with pre-trained models).
 * **DeepLabCut Community and Resources**: DeepLabCut has a supportive community forum and extensive documentation. Encourage students to explore these resources for troubleshooting, further exploration of DeepLabCut's functionalities, and discovering advanced applications.
@@ -49,7 +55,7 @@ Created: 07/13/2024 (C. Lizárraga)
 
 Updated: 07/15/2024 (C. Lizárraga)
 
-[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[University of Arizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
 
 
