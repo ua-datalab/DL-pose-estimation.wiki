@@ -1,5 +1,5 @@
 
-<img src="https://learning.cyverse.org/assets/de/logos/cyverse_logo_2022.png">
+<img src="https://learning.cyverse.org/assets/de/logos/cyverse_logo_2022.png" width=640>
 
 ***
 
