@@ -43,7 +43,7 @@ You are required to create a specific Github Repository that collects all your c
 | Srinivas | [Link]()  | [Link]() |
 
 
-
+**Remember:** we have a Slack Channel `#dl-pose-estimation` at the Data7 Slack (ua-data7.slack.com) for Q&A related with the your project. 
 
 ***
 
