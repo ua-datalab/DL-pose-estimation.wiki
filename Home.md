@@ -60,14 +60,17 @@ By working with _DeepLabCut_, participants gain practical experience with deep l
 
 ***
 
-## Learning Plan: Leveraging DeepLabCut for Video Pose Analysis (4 Weeks)
+## Learning Plan: Leveraging DeepLabCut for Video Pose Analysis (5 Weeks)
 
 This plan guides participants to leverage the _DeepLabCut_ toolbox for building a video pose estimation system.
 
 **Target Audience**: Participants with basic [Python programming](https://en.wikipedia.org/wiki/Python_(programming_language)) knowledge and an interest in [deep learning](https://en.wikipedia.org/wiki/Deep_learning) and [computer vision](https://en.wikipedia.org/wiki/Computer_vision).
 
-**Software**: Python (with libraries like NumPy, OpenCV)
+***
 
+**Activities Plan**:
+
+* [**Week 0**: Getting Ready](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-0:-Getting-ready)
 * [**Week 1**: DeepLabCut Introduction and Environment Setup](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-1:-DeepLabCut-Introduction-and-Environment-Setup).
 * [**Week 2**: Data Collection and Annotation with DeepLabCut](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-2:-Data-Collection-and-Annotation-with-DeepLabCut).
 * [**Week 3**: DeepLabCut Training and Evaluation](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-3:-DeepLabCut-Training-and-Evaluation).
