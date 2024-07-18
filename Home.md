@@ -80,7 +80,7 @@ This plan guides participants to leverage the _DeepLabCut_ toolbox for building 
 
 This plan leverages _DeepLabCut_'s capabilities, reducing the need for the participants to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
 
-Remember, this is a flexible framework. Adapt it based on partixipant progress, chosen complexity, and DeepLabCut's latest functionalities.
+Remember, this is a flexible framework. Adapt it based on participant progress, chosen complexity, and DeepLabCut's latest functionalities.
 
 ***
 
