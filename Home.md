@@ -76,6 +76,8 @@ This plan guides participants to leverage the _DeepLabCut_ toolbox for building 
 * [**Week 3**: DeepLabCut Training and Evaluation](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-3:-DeepLabCut-Training-and-Evaluation).
 * [**Week 4**: Video Analysis and Refinement](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-4:-Video-Analysis-and-Refinement).
 
+***
+
 This plan leverages _DeepLabCut_'s capabilities, reducing the need for the participants to build a model from scratch. It focuses on practical application and encourages exploration of DeepLabCut's features.
 
 Remember, this is a flexible framework. Adapt it based on partixipant progress, chosen complexity, and DeepLabCut's latest functionalities.
