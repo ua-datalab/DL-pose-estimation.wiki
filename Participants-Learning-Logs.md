@@ -36,11 +36,11 @@ You are required to create a specific Github Repository that collects all your c
 
 ## Participants Github Repos
 
-| Name | Github Repo|
-| :-- | :-- |
-| Sahil | [Link]() |
-| Sidh | [Link]() |
-| Srinivas | [Link]()  |
+| Name | Github Repo| Wiki | 
+| :-- | :-- | :-- |
+| Sahil | [Link]() | [Link]() |
+| Sidh | [Link]() | [Link]() |
+| Srinivas | [Link]()  | [Link]() |
 
 
 
