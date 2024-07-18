@@ -31,6 +31,20 @@ You are required to create a specific Github Repository that collects all your c
     └── test_train_model.py         # test functions for train_model.py
 ```
 
+
+***
+
+## Participants Github Repos
+
+| Name | Github Repo|
+| :-- | :-- |
+| Sahil | [Link]() |
+| Sidh | [Link]() |
+| Srinivas | [Link]()  |
+
+
+
+
 ***
 
 Created: 07/17/2024 (C. Lizárraga)
