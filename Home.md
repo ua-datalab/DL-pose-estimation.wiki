@@ -90,6 +90,7 @@ Remember, this is a flexible framework. Adapt it based on participant progress, 
 * [Lightning Pose: improved animal pose estimation via semi-supervised learning, Bayesian ensembling and cloud-native open-source tools](https://www.nature.com/articles/s41592-024-02319-1)
 * [SLEAP: A deep learning system for multi-animal pose tracking](https://www.nature.com/articles/s41592-022-01426-1?fromPaywallRec=false)
 * [SuperAnimal pretrained pose estimation models for behavioral analysis](https://www.nature.com/articles/s41467-024-48792-2) 
+* [Using DeepLabCut for 3D markerless pose estimation across species and behaviors](https://www.nature.com/articles/s41596-019-0176-0)
 
 ***
 
