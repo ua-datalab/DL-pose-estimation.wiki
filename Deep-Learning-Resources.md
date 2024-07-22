@@ -26,6 +26,7 @@ There is a large collection of available software tools and libraries that have 
 * [Facenet PyTorch](https://github.com/timesler/facenet-pytorch)
 * [Google MediaPipe Studio](https://mediapipe-studio.webapps.google.com/home) (Object detection, image classification, image segmentation, interactive segmentation, gesture recognition, hand landmark detection, face detection, face landmark detection, pose landmark detection,... )
 [MediaPipe 1.0](https://github.com/google-ai-edge/mediapipe?tab=readme-ov-file) ([Docs](https://ai.google.dev/edge/mediapipe/solutions/guide) | [Samples](https://github.com/google-ai-edge/mediapipe-samples/tree/main))
+* [BlazeFace: How to Run Real-time Object Detection in the Browser](https://medium.com/towards-data-science/blazeface-how-to-run-real-time-object-detection-in-the-browser-66c2ac9acd75)
 
 ## Open Courses
 
@@ -41,6 +42,11 @@ There is a large collection of available software tools and libraries that have 
 * [Reinforcement Learning Course](https://www.davidsilver.uk/teaching/). David Silver.
 * [MIT 6.S191: Introduction to Deep Learning](http://introtodeeplearning.com/). Alexander Amini.
 
+## MLflow
+
+* [MLOps — A Gentle Introduction to Mlflow Pipelines](https://medium.com/towards-data-science/mlops-a-gentle-introduction-to-mlflow-pipelines-c7bcec88a6ec)
+* [MLOps — Hyperparameters Tuning with MLflow and Hydra Sweeps](https://medium.com/towards-data-science/hyperparameters-tuning-with-mlflow-and-hydra-sweeps-7253d97d7897)
+* [MLOps: From Jupyter to Production](https://semaphoreci.medium.com/mlops-from-jupyter-to-production-c7e9b328158a)
 
 ## Books
 
