@@ -39,6 +39,7 @@ There is a large collection of available software tools and libraries that have 
 * [Introduction to Deep Learning](https://cds.nyu.edu/deep-learning/). Yann LeCun, NYU.
 * [Google Machine Learning Education](https://developers.google.com/machine-learning). Foundational courses by Google.
 * [Introduction to Machine Learning](https://www.simplilearn.com/tutorials/machine-learning-tutorial/introduction-to-machine-learning). Simpl¡Learn.com.
+* [Deep Learning Fundamentals - PyTorch Lightning](https://lightning.ai/courses/deep-learning-fundamentals/). Sebastian Raschka. 
 * [Reinforcement Learning Course](https://www.davidsilver.uk/teaching/). David Silver.
 * [MIT 6.S191: Introduction to Deep Learning](http://introtodeeplearning.com/). Alexander Amini.
 
@@ -73,7 +74,7 @@ There is a large collection of available software tools and libraries that have 
 
 ***
 
-Updated: 7/15/2024
+Updated: 7/31/2024
 
 University of Arizona [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, 2024.
 
