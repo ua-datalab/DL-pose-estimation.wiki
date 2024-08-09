@@ -44,7 +44,22 @@ Then you will get the active GUI
 
 <img src="https://github.com/ua-datalab/DL-pose-estimation/blob/main/images/DeepLabCutGUI.png" width=640>
 
-You are ready to start.
+You are ready to start with your projects.
+
+Use `command Q` in the MacBook to finish. 
+
+## Installation of DeepLabCut in CyVerse
+
+**Installing in an Ubuntu desktop**
+
+Go to [CyVerse's Discovery Environment](https://de.cyverse.org/) and from the `App menu`, launch a `Ubuntu_Desktop_analysis1` instance.
+
+(If the instance is not completely launching due to resource allocation (gets stuck for example at 60%), then go to the `Analyses menu` and kill the process (red cross button). And try again.)
+
+
+
+
+
 
 
 ***
