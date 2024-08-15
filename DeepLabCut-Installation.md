@@ -10,7 +10,7 @@ We are going to follow the installation instructions that are given on the [inst
 
 **Download the miniconda suite**
 
-We use the recommended [miniconda installation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html). You can download the appropriate [miniconda installer](https://docs.anaconda.com/miniconda/) from the Anaconda site. Select the platform: Intel or Apple M1. You can do a graphical installation (`pkg`) or via terminal (`bash`).
+We use the recommended [miniconda installation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html). You can download the appropriate [miniconda installer](https://docs.anaconda.com/miniconda/) from the Anaconda site. Select the platform: Intel or Apple M1. You can do a graphical installation (`pkg`) or via terminal (`bash`). The `pkg` installation is easier. 
 
 ***
 
