@@ -100,7 +100,7 @@ If there are no missing packages, then you are ready to run `deeplabcut`
 python -m deeplabcut
 ```
 ***
-
+<!--
 ### Download the DeepLabCut `YAML` file
 
 Go directly to the DeepLabCut repository and download the raw [DEEPLABCUT.yaml](https://github.com/DeepLabCut/DeepLabCut/blob/main/conda-environments/DEEPLABCUT.yaml) file. 
@@ -129,6 +129,8 @@ You are now ready to run DeepLabCut
 ```
 python -m deeplabcut
 ```
+-->
+
 Then you will get the active GUI
 
 <img src="https://github.com/ua-datalab/DL-pose-estimation/blob/main/images/DeepLabCutGUI.png" width=640>
