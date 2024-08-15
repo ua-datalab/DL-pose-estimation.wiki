@@ -45,6 +45,12 @@ There is a large collection of available software tools and libraries that have 
 
 ## MLflow
 
+
+* [MLOps 101: The Foundation for Your AI Strategy](https://www.datarobot.com/mlops-101/)
+* [MLOps guide](https://huyenchip.com/mlops/). [Chip Huyen](https://huyenchip.com/).
+* [Machine Learning Operations (MLOps): Overview, Definition, and Architecture](https://arxiv.org/abs/2205.02302)
+* [MLOps: Machine Learning Lifecycle](https://towardsdatascience.com/machine-learning-lifecycle-in-mlops-era-5b45284c0e34)
+* [A Beginner-Friendly Introduction to MLOps](https://towardsdatascience.com/a-beginner-friendly-introduction-to-mlops-95282f25325c)
 * [MLOps — A Gentle Introduction to Mlflow Pipelines](https://medium.com/towards-data-science/mlops-a-gentle-introduction-to-mlflow-pipelines-c7bcec88a6ec)
 * [MLOps — Hyperparameters Tuning with MLflow and Hydra Sweeps](https://medium.com/towards-data-science/hyperparameters-tuning-with-mlflow-and-hydra-sweeps-7253d97d7897)
 * [MLOps: From Jupyter to Production](https://semaphoreci.medium.com/mlops-from-jupyter-to-production-c7e9b328158a)
