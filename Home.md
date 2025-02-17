@@ -123,7 +123,7 @@ Remember, this is a flexible framework. Adapt it based on participant progress, 
 -->
 
 
-***
+
 
 ## Other Pose Estimation Software Tools
 
