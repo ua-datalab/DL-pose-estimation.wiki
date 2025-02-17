@@ -1,4 +1,4 @@
-## Welcome to the Deep Learning Pose Estimation Wiki!
+# Welcome to the Deep Learning Pose Estimation Wiki!
 
 <img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1588292233203-FD1DVKAQYNV2TU91CO7R/ke17ZwdGBToddI8pDm48kIX24IsDPzy6M4KUaihfICJZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIxtGUdkzp028KVNnpOijF3PweOM5su6FUQHO6Wkh72Nw/dlc_eco.gif?format=1000w" width=640>
 
@@ -12,15 +12,15 @@
 
 Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting [animal poses](https://en.wikipedia.org/wiki/Pose_tracking) without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. 
 
+***
+
 ### DeepLabCut
 
 We introduced [_DeepLabCut_](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like [GUIs](https://en.wikipedia.org/wiki/Graphical_user_interface), performance improvements, and [active-learning-based](https://en.wikipedia.org/wiki/Active_learning) refinement. We offer a step-by-step guide for creating a reusable analysis [pipeline](https://en.wikipedia.org/wiki/Pipeline_(computing)) with a [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
 
 _DeepLabCut_ offers tools to create annotated [training sets](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets), train feature detectors, and analyze behavioral videos. It is used with mice, zebrafish, flies, and even rare subjects like babies and cheetahs.
 
-***
-
-### DeepLabCut resources
+#### DeepLabCut resources
 
 You can find a list of _DeepLabCut_ resources to learn how to use it.
 
@@ -52,7 +52,7 @@ You can find a list of _DeepLabCut_ resources to learn how to use it.
 - Remote training/inference workflow support (enabling SLEAP usage without GPUs)
 - Flexible developer API for building integrated apps and customization
 
-### SLEAP Resources
+#### SLEAP Resources
 
 Here is a list of learning resources about SLEAP 
 
@@ -65,7 +65,7 @@ Here is a list of learning resources about SLEAP
 
 ***
 
-## Background and Relevance: DeepLabCut for Video Pose Analysis
+### Background and Relevance: DeepLabCut for Video Pose Analysis
 
 **The Problem of Pose Estimation**: Understanding how animals and humans move is crucial in various fields, from biology and neuroscience to sports science and [human-computer interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction). Extracting [pose information](https://en.wikipedia.org/wiki/Pose_tracking) (body part locations) from video data is a challenging task known as [pose estimation](https://en.wikipedia.org/wiki/3D_pose_estimation). Traditional methods rely on handcrafted features and are often complex and domain-specific.
 
@@ -80,6 +80,8 @@ The _DeepLabCut_ library offers several advantages:
 * **Reduced Coding Burden**: _DeepLabCut_ eliminates the need to build complex deep learning pipelines from scratch. Users can focus on data preparation and customizing training configurations.
 * **Streamlined Workflow**: _DeepLabCut_ offers a structured workflow for pose estimation projects. It guides users through data collection, annotation, training, and evaluation stages.
 * **Built-in Functionality**: _DeepLabCut_ provides functionalities for data pre-processing, model training, evaluation, and video analysis. This reduces the need for external libraries and simplifies project development.
+
+***
 
 ## Expected Study Cases: Exploring Animal and Human Movement
 
