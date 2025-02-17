@@ -41,7 +41,7 @@ You can find a list of _DeepLabCut_ resources to learn how to use it.
 
 [**SLEAP**](https://sleap.ai/) is an open-source, deep learning-based framework for multi-animal pose tracking [[(Pereira et al., Nature Methods, 2022)](https://www.nature.com/articles/s41592-022-01426-1)](https://www.nature.com/articles/s41592-022-01426-1). The software can track any type and number of animals while providing an advanced GUI for active learning and proofreading of labels.
 
-** SLEAP Features**
+**SLEAP Features**
 
 - Simple one-line installation compatible with all operating systems
 - Specialized GUI with human-in-the-loop workflow for efficient large-scale dataset labeling
