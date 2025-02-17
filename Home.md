@@ -33,6 +33,7 @@ You can find a list of _DeepLabCut_ resources to learn how to use it.
 * [Docs 5: Video Analysis with DeepLabCut](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/video-analysis.md)
 * [Docs: User Overview](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/UseOverviewGuide.md)
 * [Workshop materials](https://github.com/DeepLabCut/DeepLabCut-Workshop-Materials)
+* [AmadeusGPT](https://github.com/AdaptiveMotorControlLab/AmadeusGPT). AmadeusGPT is a natural language interface that turns natural language descriptions of behaviors into machine-executable code.
 
 ***
 
