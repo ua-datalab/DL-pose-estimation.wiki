@@ -129,12 +129,14 @@ Remember, this is a flexible framework. Adapt it based on participant progress, 
 
 ### Animal Pose Estimation and Tracking
 
-* [DeepPoseKit](https://github.com/jgraving/DeepPoseKit) (5 years old). DeepPoseKit is a software toolkit with a high-level API for 2D pose estimation for a single animal of user-defined keypoints using deep learning. 
-* [Anti-Drift Pose Tracker (ADPT)](https://github.com/tangguoling/ADPT). A transformer-based network for robust animal pose estimation cross-species. ADPT significantly reduces body point drifting in animal pose estimation and outperforms existing deep learning methods such as [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut), [SLEAP](https://github.com/talmolab/sleap), and [DeepPoseKit](https://github.com/jgraving/DeepPoseKit).
+* [**DeepPoseKit**](https://github.com/jgraving/DeepPoseKit) (5 years old). DeepPoseKit is a software toolkit with a high-level API for 2D pose estimation for a single animal of user-defined keypoints using deep learning. 
+* [**Anti-Drift Pose Tracker (ADPT)**](https://github.com/tangguoling/ADPT). A transformer-based network for robust animal pose estimation cross-species. ADPT significantly reduces body point drifting in animal pose estimation and outperforms existing deep learning methods such as [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut), [SLEAP](https://github.com/talmolab/sleap), and [DeepPoseKit](https://github.com/jgraving/DeepPoseKit).
+* [**Diplomat**](https://diplomattrack.org). Deep Learning-Based Identity Preserving Labeled-Object Multi-Animal Tracking
+
 
 ### Human Pose Estimation
-* [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose). An accurate multi-person pose estimator, which is the first open-source system that achieves 70+ mAP (75 mAP) on COCO dataset and 80+ mAP (82.1 mAP) on MPII dataset.
-* [OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose). First real-time multi-person system to jointly detect human body, hand, facial, and foot keypoints (in total 135 keypoints) on single images.
+* [**AlphaPose**](https://github.com/MVIG-SJTU/AlphaPose). An accurate multi-person pose estimator, which is the first open-source system that achieves 70+ mAP (75 mAP) on COCO dataset and 80+ mAP (82.1 mAP) on MPII dataset.
+* [**OpenPose**](https://github.com/CMU-Perceptual-Computing-Lab/openpose). First real-time multi-person system to jointly detect human body, hand, facial, and foot keypoints (in total 135 keypoints) on single images.
 
 
 ***
