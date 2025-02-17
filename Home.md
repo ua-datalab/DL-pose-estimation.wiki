@@ -1,4 +1,4 @@
-## Welcome to the Deep Learning pose estimation Wiki!
+## Welcome to the Deep Learning Pose Estimation Wiki!
 
 <img src="https://images.squarespace-cdn.com/content/v1/57f6d51c9f74566f55ecf271/1588292233203-FD1DVKAQYNV2TU91CO7R/ke17ZwdGBToddI8pDm48kIX24IsDPzy6M4KUaihfICJZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIxtGUdkzp028KVNnpOijF3PweOM5su6FUQHO6Wkh72Nw/dlc_eco.gif?format=1000w" width=640>
 
@@ -8,15 +8,19 @@
 
 ***
 
-## DeepLabCut Applications Tutorial
+## Animal Pose Estimation using Deep Learning tools
 
-Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting [animal poses](https://en.wikipedia.org/wiki/Pose_tracking) without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. We introduced [_DeepLabCut_](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like [GUIs](https://en.wikipedia.org/wiki/Graphical_user_interface), performance improvements, and [active-learning-based](https://en.wikipedia.org/wiki/Active_learning) refinement. We offer a step-by-step guide for creating a reusable analysis [pipeline](https://en.wikipedia.org/wiki/Pipeline_(computing)) with a [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
+Tracking animal behavior noninvasively is crucial for many scientific fields. Extracting [animal poses](https://en.wikipedia.org/wiki/Pose_tracking) without markers is essential in biomechanics, genetics, ethology, and neuroscience but challenging in dynamic backgrounds. 
+
+### DeepLabCut
+
+We introduced [_DeepLabCut_](https://www.mackenziemathislab.org/deeplabcut), an open-source toolbox that adapts a [human pose-estimation algorithm](https://en.wikipedia.org/wiki/3D_pose_estimation), allowing users to train a [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) with minimal data to track features accurately. Our updated Python package includes new features like [GUIs](https://en.wikipedia.org/wiki/Graphical_user_interface), performance improvements, and [active-learning-based](https://en.wikipedia.org/wiki/Active_learning) refinement. We offer a step-by-step guide for creating a reusable analysis [pipeline](https://en.wikipedia.org/wiki/Pipeline_(computing)) with a [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) in 1–12 hours. Additionally, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) environments and [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are available for cloud resources like [Google Colaboratory](https://colab.research.google.com/) or [CyVerse Discovery Environment](https://de.cyverse.org/).
 
 _DeepLabCut_ offers tools to create annotated [training sets](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets), train feature detectors, and analyze behavioral videos. It is used with mice, zebrafish, flies, and even rare subjects like babies and cheetahs.
 
 ***
 
-## DeepLabCut resources
+### DeepLabCut resources
 
 You can find a list of _DeepLabCut_ resources to learn how to use it.
 
@@ -29,6 +33,34 @@ You can find a list of _DeepLabCut_ resources to learn how to use it.
 * [Docs 5: Video Analysis with DeepLabCut](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/beginner-guides/video-analysis.md)
 * [Docs: User Overview](https://github.com/DeepLabCut/DeepLabCut/blob/main/docs/UseOverviewGuide.md)
 * [Workshop materials](https://github.com/DeepLabCut/DeepLabCut-Workshop-Materials)
+
+***
+
+### SLEAP (Social LEAP Estimates Animal Poses)
+
+[**SLEAP**](https://sleap.ai/) is an open-source, deep learning-based framework for multi-animal pose tracking [[(Pereira et al., Nature Methods, 2022)](https://www.nature.com/articles/s41592-022-01426-1)](https://www.nature.com/articles/s41592-022-01426-1). The software can track any type and number of animals while providing an advanced GUI for active learning and proofreading of labels.
+
+** SLEAP Features**
+
+- Simple one-line installation compatible with all operating systems
+- Specialized GUI with human-in-the-loop workflow for efficient large-scale dataset labeling
+- Single- and multi-animal pose estimation using *top-down* and *bottom-up* training approaches
+- State-of-the-art pretrained and customizable neural networks that achieve *accurate predictions* with *minimal* labels
+- Rapid training: 15–60 minutes on a single GPU for typical datasets
+- High-speed inference: up to 600+ FPS for batch processing, under 10ms latency for real-time applications
+- Remote training/inference workflow support (enabling SLEAP usage without GPUs)
+- Flexible developer API for building integrated apps and customization
+
+### SLEAP Resources
+
+Here is a list of learning resources about SLEAP 
+
+* [Main Github](https://github.com/talmolab/sleap)
+* [SLEAP Installation](https://sleap.ai/installation.html)
+* [SLEAP Tutorial](https://sleap.ai/tutorials/tutorial.html)
+* [SLEAP Guides](https://sleap.ai/guides/index.html)
+* [SLEAP Notebooks](https://sleap.ai/notebooks/index.html)
+
 
 ***
 
@@ -68,6 +100,7 @@ This plan guides participants to leverage the _DeepLabCut_ toolbox for building 
 
 ***
 
+<!--
 **Activities Plan**:
 
 * [**Week 0**: Getting Ready](https://github.com/ua-datalab/DL-pose-estimation/wiki/Week-0:-Getting-ready)
@@ -83,6 +116,7 @@ This plan leverages _DeepLabCut_'s capabilities, reducing the need for the parti
 Remember, this is a flexible framework. Adapt it based on participant progress, chosen complexity, and DeepLabCut's latest functionalities.
 
 ***
+-->
 
 ## Related references
 
@@ -96,7 +130,7 @@ Remember, this is a flexible framework. Adapt it based on participant progress, 
 
 Created: 07/13/2024 (C. Lizárraga)
 
-Updated: 07/15/2024 (C. Lizárraga)
+Updated: 02/17/2025 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
