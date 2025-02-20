@@ -96,7 +96,7 @@ By working with _DeepLabCut_, participants gain practical experience with deep l
 ***
 
 
-## Learning Plan: Leveraging DeepLabCut for Video Pose Analysis (5 Weeks)
+## :blue_book: Learning Plan: Leveraging DeepLabCut for Video Pose Analysis (5 Weeks)
 
 This plan guides participants to leverage the _DeepLabCut_ toolbox for building a video pose estimation system.
 
