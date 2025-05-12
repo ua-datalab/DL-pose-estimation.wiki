@@ -61,6 +61,8 @@ Here is a list of learning resources about SLEAP
 * [SLEAP Tutorial](https://sleap.ai/tutorials/tutorial.html)
 * [SLEAP Guides](https://sleap.ai/guides/index.html)
 * [SLEAP Notebooks](https://sleap.ai/notebooks/index.html)
+* [SLEAP ChatGPT Assistant](https://chatgpt.com/g/g-ItAvSO3id-sleap-assistant)
+
 
 
 ***
